@@ -1,8 +1,8 @@
-#new python program
+#merge confilct
 
 num = int(input())
 
-if (num > 0):
-    print("its greater than 0")
+if (num % 2 == 0):
+    print("its an even number")
 else:
-    print("Its lesser than 0")
+    print("its an odd number")
